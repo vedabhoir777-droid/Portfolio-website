@@ -1,16 +1,20 @@
-# React + Vite
+# 🚀 Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal portfolio website showcasing my education, skills, projects, and contact information.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Responsive Design
+* Modern User Interface
+* About Me Section
+* Education Section
+* Skills Section
+* Projects Showcase
+* Contact Information
 
-## React Compiler
+## 📸 Portfolio Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![image alt](https://github.com/vedabhoir777-droid/Portfolio-website/blob/b50ac36cd6a57a202844b7a922aff4b46802fff0/Screenshot%202026-06-23%20202643.png)
+![image alt](https://github.com/vedabhoir777-droid/Portfolio-website/blob/45c2add76a8a169dbf7449dc0e525a1616af5f87/Screenshot%202026-06-23%20202708.png)
+![image alt](https://github.com/vedabhoir777-droid/Portfolio-website/blob/7a0652990808524e45b3a64f7e3dc73fc643a623/Screenshot%202026-06-23%20202724.png)
+![iamge alt](https://github.com/vedabhoir777-droid/Portfolio-website/blob/28f8cd7dd4cae865c134e5d46de3fac85a1e0c93/Screenshot%202026-06-23%20202815.png)
