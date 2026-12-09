@@ -1,40 +1,59 @@
-function Navbar() {
-  return (
-    <nav
-      style={{
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-        padding: "18px 50px",
-        backgroundColor: "transparent",
-        backdropFilter: "blur(10px)",
-        position: "sticky",
-        top: 0,
-        zIndex: 1000,
-        borderBottom: "1px solid #cbd5e1",
-      }}
-    >
-      <h2 style={{ color: "#111827", margin: 0 }}>
-        Vedanti Bhoir
-      </h2>
+import { useState } from "react";
 
-      <div style={{ display: "flex", gap: "25px" }}>
-        {["home", "about", "education", "skills", "projects", "contact"].map((item) => (
+function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const links = [
+    ["Home", "#home"],
+    ["About", "#about"],
+    ["Education", "#education"],
+    ["Skills", "#skills"],
+    ["Projects", "#projects"],
+    ["Contact", "#contact"],
+  ];
+
+  return (
+    <nav className="main-nav">
+      <a
+        href="#home"
+        className="nav-logo"
+        onClick={() => setMenuOpen(false)}
+      >
+        V<span>.</span>B
+      </a>
+
+      <button
+        className="nav-menu-btn"
+        onClick={() => setMenuOpen(!menuOpen)}
+        aria-label={menuOpen ? "Close navigation" : "Open navigation"}
+        aria-expanded={menuOpen}
+        aria-controls="nav-links"
+      >
+        {menuOpen ? "CLOSE" : "MENU"}
+      </button>
+
+      <div
+        className={`nav-items ${menuOpen ? "nav-open" : ""}`}
+        id="nav-links"
+      >
+        {links.map(([name, url]) => (
           <a
-            key={item}
-            href={`#${item}`}
-            style={{
-              textDecoration: "none",
-              color: "#374151",
-              fontWeight: "500",
-            }}
-            onMouseEnter={(e) => (e.target.style.color = "#2563eb")}
-            onMouseLeave={(e) => (e.target.style.color = "#374151")}
+            key={name}
+            href={url}
+            onClick={() => setMenuOpen(false)}
           >
-            {item.toUpperCase()}
+            {name}
           </a>
         ))}
       </div>
+
+      <a
+        href="#contact"
+        className="nav-contact"
+        onClick={() => setMenuOpen(false)}
+      >
+        Let's Talk ↗
+      </a>
     </nav>
   );
 }

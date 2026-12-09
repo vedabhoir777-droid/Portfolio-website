@@ -1,85 +1,112 @@
+const projects = [
+  {
+    number: "01",
+    category: "WEB DEVELOPMENT",
+    title: "TechVerse Store",
+    description:
+      "An e-commerce website featuring product browsing, user authentication and shopping functionality.",
+    technologies: ["React", "Supabase", "E-Commerce"],
+    github:
+      "https://github.com/vedabhoir777-droid/Techverse-store",
+    demo: "https://techverse-store.vercel.app/",
+  },
+  {
+    number: "02",
+    category: "ARTIFICIAL INTELLIGENCE",
+    title: "AI Resume Analyzer",
+    description:
+      "A resume analysis project designed to evaluate resumes, provide AI-assisted feedback and help users identify areas for improvement.",
+    technologies: ["AI", "Resume Analysis", "Web Development"],
+    github:
+      "https://github.com/vedabhoir777-droid/careerai-resume-analyzer",
+    demo:
+      "https://careerai-resume-analyzer-seven.vercel.app/",
+  },
+  {
+    number: "03",
+    category: "MOBILE APP DEVELOPMENT",
+    title: "TechVerse Store – React Native",
+    description:
+      "A mobile e-commerce application featuring product browsing, category filtering and wishlist functionality.",
+    technologies: ["React Native", "Expo", "Supabase"],
+    github:
+      "https://github.com/vedabhoir777-droid/TechVerseStore-ReactNative",
+    demo: null,
+  },
+  {
+    number: "04",
+    category: "AI-ASSISTED / NO-CODE",
+    title: "AI Contract & Legal Document Analyzer",
+    description:
+      "A prompt-based project created with AI tools to explore the analysis of contracts and legal documents without traditional coding.",
+    technologies: ["AI Tools", "Prompt-Based Development", "No-Code"],
+    github: "https://github.com/vedabhoir777-droid/ai",
+    demo: "https://ai-itr6.vercel.app/",
+  },
+];
+
 function Projects() {
-  const projects = [
-    {
-      title: "E-Commerce Website",
-      desc: "Created an e-commerce website using React and Supabase with a focus on responsive design and smooth user experience.",
-    },
-    {
-      title: "Portfolio Website",
-      desc: "Built a personal portfolio website using React to showcase my skills, projects, and educational background.",
-    },
-  ];
-
   return (
-    <section
-      id="projects"
-      style={{
-        padding: "70px 10%",
-        textAlign: "center",
-      }}
-    >
-      <h2
-        style={{
-          fontSize: "40px",
-          color: "#111827",
-          marginBottom: "40px",
-        }}
-      >
-        Projects
-      </h2>
+    <section className="projects-section" id="projects">
+      <div className="section-heading">
+        <p className="section-label">MY WORK</p>
 
-      <div
-        style={{
-          display: "flex",
-          gap: "25px",
-          justifyContent: "center",
-          flexWrap: "wrap",
-        }}
-      >
-        {projects.map((p, i) => (
-          <div
-            key={i}
-            style={{
-              width: "320px",
-              backgroundColor: "#ffffff",
-              padding: "30px",
-              borderRadius: "16px",
-              border: "1px solid #cbd5e1",
-              boxShadow: "0 8px 20px rgba(0,0,0,0.08)",
-              transition: "all 0.3s ease",
-              cursor: "pointer",
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.transform = "translateY(-8px)";
-              e.currentTarget.style.boxShadow =
-                "0 15px 30px rgba(0,0,0,0.12)";
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.transform = "translateY(0)";
-              e.currentTarget.style.boxShadow =
-                "0 8px 20px rgba(0,0,0,0.08)";
-            }}
-          >
-            <h3
-              style={{
-                color: "#2563eb",
-                fontSize: "24px",
-                marginBottom: "12px",
-              }}
-            >
-              {p.title}
-            </h3>
+        <h2>Projects I've Built & Explored</h2>
 
-            <p
-              style={{
-                color: "#4b5563",
-                lineHeight: "1.7",
-                fontSize: "16px",
-              }}
-            >
-              {p.desc}
+        <p className="section-subtitle">
+          From web and mobile development to AI-assisted ideas,
+          these projects reflect my learning and practical exploration
+          of technology.
+        </p>
+      </div>
+
+      <div className="projects-grid">
+        {projects.map((project) => (
+          <article className="project-card" key={project.number}>
+            <div className="project-top">
+              <span className="project-category">
+                {project.category}
+              </span>
+
+              <span className="card-number">
+                {project.number}
+              </span>
+            </div>
+
+            <h3>{project.title}</h3>
+
+            <p className="project-description">
+              {project.description}
             </p>
-          </div>
+
+            <div className="project-technologies">
+              {project.technologies.map((technology) => (
+                <span key={technology}>{technology}</span>
+              ))}
+            </div>
+
+            <div className="project-actions">
+              {project.demo && (
+                <a
+                  href={project.demo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link project-demo"
+                >
+                  Live Demo ↗
+                </a>
+              )}
+
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-link project-github"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </article>
         ))}
       </div>
     </section>

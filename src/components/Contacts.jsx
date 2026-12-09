@@ -1,17 +1,30 @@
 function Contact() {
   return (
-    <section id="contact" style={{ padding: "10px 10%", textAlign: "center" }}>
-      <h2 style={{ fontSize: "40px", color: "#111827" }}>
-        Contact Me
-      </h2>
+    <section className="contact-section" id="contact">
+      <div className="contact-content">
+        <p className="section-label">LET'S CONNECT</p>
 
-      <p style={{ color: "#4b5563", fontSize: "18px" }}>
-        📧 vedabhoir777@gmail.com
-      </p>
+        <h2>
+          Have an idea?
+          <br />
+          Let's make it <span>happen.</span>
+        </h2>
 
-      <p style={{ color: "#4b5563", fontSize: "18px" }}>
-        💻 github.com/vedabhoir777-droid
-      </p>
+        <p>
+          I'm open to connecting with fellow learners,
+          developers and people who share an interest
+          in technology and innovation.
+        </p>
+
+        <a
+          href="https://github.com/vedabhoir777-droid"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="contact-button"
+        >
+          Connect on GitHub ↗
+        </a>
+      </div>
     </section>
   );
 }

@@ -1,68 +1,55 @@
 function Skills() {
-  const skills = ["HTML","CSS","JavaScript","React","GitHub","Supabase",];
+  const skillGroups = [
+    {
+      title: "Web Development",
+      number: "01",
+      skills: ["HTML", "CSS", "JavaScript", "React"],
+    },
+    {
+      title: "Programming",
+      number: "02",
+      skills: ["Python"],
+    },
+    {
+      title: "Areas of Interest",
+      number: "03",
+      skills: [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "AI-assisted Tools",
+      ],
+    },
+  ];
 
   return (
-    <section
-      id="skills"
-      style={{
-        padding: "20px",
-        backgroundColor: "transparent",
-        textAlign: "center",
-      }}
-    >
-      {/* TITLE */}
-      <h2
-        style={{
-          fontSize: "40px",
-          marginBottom: "40px",
-          color: "#0f172a",
-        }}
-      >
-        Skills
-      </h2>
+    <section className="skills-section" id="skills">
+      <div className="section-heading">
+        <p className="section-label">MY TECHNICAL TOOLKIT</p>
 
-      {/* SKILL BOXES */}
-      <div
-        style={{
-          display: "flex",
-          flexWrap: "wrap",
-          justifyContent: "center",
-          gap: "20px",
-        }}
-      >
-        {skills.map((skill, index) => (
-          <div
-            key={index}
-            style={{
-              background: "rgba(37, 99, 235, 0.08)", // soft blue tint
-              color: "#1e293b",
-              padding: "15px 25px",
-              borderRadius: "12px",
-              border: "1px solid rgba(37, 99, 235, 0.2)",
-              fontWeight: "600",
-              cursor: "pointer",
-              boxShadow: "0 2px 8px rgba(0,0,0,0.05)",
-              transition: "all 0.3s ease",
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.transform = "translateY(-6px)";
-              e.currentTarget.style.boxShadow =
-                "0 10px 25px rgba(0,0,0,0.12)";
-              e.currentTarget.style.borderColor = "#2563eb";
-              e.currentTarget.style.background =
-                "rgba(37, 99, 235, 0.15)";
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.transform = "translateY(0)";
-              e.currentTarget.style.boxShadow =
-                "0 2px 8px rgba(0,0,0,0.05)";
-              e.currentTarget.style.borderColor =
-                "rgba(37, 99, 235, 0.2)";
-              e.currentTarget.style.background =
-                "rgba(37, 99, 235, 0.08)";
-            }}
-          >
-            {skill}
+        <h2>
+          Skills & <span>Interests</span>
+        </h2>
+
+        <p className="section-subtitle">
+          Technologies and concepts I'm learning and exploring
+          through practice and projects.
+        </p>
+      </div>
+
+      <div className="skills-grid">
+        {skillGroups.map((group) => (
+          <div className="skill-card" key={group.number}>
+            <span className="skill-number">{group.number}</span>
+
+            <h3>{group.title}</h3>
+
+            <div className="skill-tags">
+              {group.skills.map((skill) => (
+                <span className="skill-tag" key={skill}>
+                  {skill}
+                </span>
+              ))}
+            </div>
           </div>
         ))}
       </div>
